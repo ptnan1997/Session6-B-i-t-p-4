@@ -1,0 +1,52 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+header{
+    background-color:#4caf50;
+    text-align: center;
+    color:#fcfefc;
+    line-height: 40px;
+    padding:20px 0px;
+}
+nav a{
+    color:#2b70b9;
+}
+main{
+    padding-top: 20px;
+    padding-left: 40px;
+    position:relative;
+    line-height: 40px;
+    height:auto;
+}
+.chuyenmuc{
+    width:200px;
+    height:400px;
+    padding-top:20px;
+    padding-left:20px;
+    border:1px solid #dadada;
+    background-color: #f9f9f9;
+    position:relative;
+}
+
+
+article{
+    width:500px;
+    position:absolute;
+    top:30px;
+    left:250px;
+    display:block;
+}
+.contact{
+    text-align: center;
+    background-color: #333333;
+    color:#f9f9f9;
+    line-height: 30px;
+    margin-top:10px;
+    padding:10px 0px;
+}
+a{
+    color:#7d83f2;
+    
+}
